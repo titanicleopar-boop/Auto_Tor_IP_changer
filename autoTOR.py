@@ -48,7 +48,7 @@ print('''\033[1;32;40m \n
                 V 2.1
 from mrFD
 ''')
-print("\033[1;40;31m http://facebook.com/ninja.hackerz.kurdish/\n")
+print("\033[1;40;31m https://www.youtube.com/@byroot3254\n")
 
 os.system("service tor start")
 
